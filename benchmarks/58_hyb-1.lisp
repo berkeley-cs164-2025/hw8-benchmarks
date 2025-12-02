@@ -1,0 +1,11 @@
+(define (inc a) (+ a 1))
+(define (double a) (+ a a))
+(define (combine x y) (+ (inc x) (double y)))
+
+(define (main)
+  (let ((a 3))
+    (let ((b 4))
+      (let ((c (combine a b)))
+        (let ((d (+ c 5)))
+          d)))))
+(main)

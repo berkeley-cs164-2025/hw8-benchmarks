@@ -1,0 +1,12 @@
+(define (add2 x) (+ x 2))
+(define (triple x) (+ x (+ x x)))
+(define (combine a b) (+ (add2 a) (triple b)))
+
+(define (main)
+  (let ((x 1))
+    (let ((y 3))
+      (let ((z (combine x y)))
+        (let ((w (+ z 5)))
+          (let ((v (combine w x)))
+            v))))))
+(main)

@@ -1,0 +1,18 @@
+(define (cse-optim n)
+    (let ((x (+ n 57)))
+        (let ((y (+ n 57)))
+            (let ((z (+ n 57)))
+                (let ((a (+ n 57)))
+                    (let ((b (+ n 57)))
+                        (if (< n 1)
+                            0
+                            (+ (+ (- (+ (+ a b) x) y) z) (cse-optim (- n 1)))
+                        )
+                    )
+                )
+            )
+        )
+    )
+)
+
+(print (cse-optim 10))

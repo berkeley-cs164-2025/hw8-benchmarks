@@ -1,0 +1,10 @@
+(define (fun x y z)
+  (if (< z 10)
+      (+ (+ (+ x 3) (- y 2))
+         (+ (+ (+ x 3) (- y 2))
+            (+ (+ x 3) (- y 2))))
+      (- (+ (+ x 3) (- y 2))
+         (sub1 (+ (+ x 3) (- y 2))))))
+
+(let ((n (read-num)))
+  (print (fun n 5 (read-num))))

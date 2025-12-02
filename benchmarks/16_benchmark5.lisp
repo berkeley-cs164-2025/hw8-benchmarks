@@ -1,0 +1,7 @@
+(define (a b) (add1 b))
+(define (c d) (add1 (a d)))
+(define (e f) (add1 (c f)))
+(define (g h) (add1 (e h)))
+(define (i j) (add1 (g j)))
+(define (k l) (add1 (i l)))
+(print (k 1))

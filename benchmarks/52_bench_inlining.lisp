@@ -1,0 +1,1 @@
+(define (f x y) (+ x y)) (define (g n) (if (= n 0) 0 (f 1 (g (- n 1))))) (print (g 1000))

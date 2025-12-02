@@ -1,0 +1,5 @@
+(let ((n 100))
+  (let ((a (+ n 10)))
+    (let ((result (+ (+ a a)
+                     (+ a a))))
+      (print result))))

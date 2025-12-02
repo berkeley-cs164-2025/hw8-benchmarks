@@ -1,0 +1,1 @@
+(define (inc x) (+ x 1)) (let ((a (+ 2 3))) (print (inc (inc (inc 5)))))

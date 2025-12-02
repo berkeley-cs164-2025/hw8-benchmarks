@@ -1,0 +1,20 @@
+(define (addtest x)
+  (let ((a 1))
+    (let ((b 2))
+      (let ((c 3))
+        (let ((d 4))
+          (let ((e 5))
+            (let ((f 6))
+              (let ((g 7))
+                (let ((h 8))
+                  (+ a (+ b (+ c (+ d (+ e (+ f (+ g (+ h x))))))))))))))))
+)
+
+(define (helper x n)
+  (if (< n 1)
+    x
+    (helper (addtest x) (- n 1))
+  )
+)
+
+(print (helper 9 100))

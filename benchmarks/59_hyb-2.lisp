@@ -1,0 +1,12 @@
+(define (add3 x) (+ x 3))
+(define (mul2 x) (+ x x))
+(define (shift x y) (+ (add3 x) (mul2 y)))
+
+(define (main)
+  (let ((p 2))
+    (let ((q 5))
+      (let ((r (shift p q)))
+        (let ((s (+ r 10)))
+          (let ((t (shift s p)))
+            t))))))
+(main)

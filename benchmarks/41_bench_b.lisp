@@ -1,0 +1,10 @@
+(define (helper-func n)
+    (- n 3)
+)
+(define (dup-call-func n)
+    (if (< n 2)
+        0
+        (+ (+ (helper-func n) (helper-func n)) (dup-call-func (- n 1)))
+    )
+)
+(print (dup-call-func 10))
